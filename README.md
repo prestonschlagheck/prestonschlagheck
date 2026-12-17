@@ -11,8 +11,7 @@ Shipping apps and AI products end to end. Head of Product at [Mano Wellness](htt
 
 #### Work
 
-- Incoming, [Anduril Industries](https://www.anduril.com/)
-  - Finance Data Analyst Intern
+- Incoming Finance Data Analyst Intern, [Anduril Industries](https://www.anduril.com/)
 - Head of Product, [Mano Wellness](https://manowellness.app)
   - AI health coach on iOS, Android, and web. Hundreds of users, 4+ corporate clients.
 - AI Strategy Intern, [Direct Journeyline Holdings](https://www.directjh.com)
@@ -24,16 +23,11 @@ Shipping apps and AI products end to end. Head of Product at [Mano Wellness](htt
 - Agentic AI Intern, [US HealthConnect](https://www.ushealthconnect.com)
   - 2 AI agents and 6 workflows. Turnaround down 35%.
 - Web Developer, [Direct Journeyline Holdings](https://www.directjh.com)
-  - Rebuilt the company's portfolio sites.
 
 #### Education & Leadership
 
+- B.S. Business Administration, [University of South Carolina](https://sc.edu/study/colleges_schools/moore/)
 - CTO, [Garnet Fund](https://www.garnetfund.org)
-  - Built the risk platform for a $100K+ student-run fund.
-- B.S. Business Administration, [Darla Moore School of Business, University of South Carolina](https://sc.edu/study/colleges_schools/moore/)
-  - Finance & Business Analytics, class of 2028. 3.72 GPA.
-- President, Sigma Phi Epsilon
-  - 230+ members, first on campus in GPA and size.
+- President, [Sigma Phi Epsilon, SC Alpha](https://www.linkedin.com/company/sigma-phi-epsilon-sc-alpha/)
 - Alpha Fund Manager, [Alpha Kappa Psi](https://www.linkedin.com/company/alpha-kappa-psi-beta-upsilon1801)
-  - Ran a $23,000 portfolio with 12 analysts, up 12% in six months.
 

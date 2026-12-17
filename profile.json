@@ -14,10 +14,8 @@
   "sections": {
     "Work": [
       {
-        "head": "Incoming, [Anduril Industries](https://www.anduril.com/)",
-        "points": [
-          "Finance Data Analyst Intern"
-        ]
+        "head": "Incoming Finance Data Analyst Intern, [Anduril Industries](https://www.anduril.com/)",
+        "points": []
       },
       {
         "head": "Head of Product, [Mano Wellness](https://manowellness.app)",
@@ -51,35 +49,25 @@
       },
       {
         "head": "Web Developer, [Direct Journeyline Holdings](https://www.directjh.com)",
-        "points": [
-          "Rebuilt the company's portfolio sites."
-        ]
+        "points": []
       }
     ],
     "Education & Leadership": [
       {
+        "head": "B.S. Business Administration, [University of South Carolina](https://sc.edu/study/colleges_schools/moore/)",
+        "points": []
+      },
+      {
         "head": "CTO, [Garnet Fund](https://www.garnetfund.org)",
-        "points": [
-          "Built the risk platform for a $100K+ student-run fund."
-        ]
+        "points": []
       },
       {
-        "head": "B.S. Business Administration, [Darla Moore School of Business, University of South Carolina](https://sc.edu/study/colleges_schools/moore/)",
-        "points": [
-          "Finance & Business Analytics, class of 2028. 3.72 GPA."
-        ]
-      },
-      {
-        "head": "President, Sigma Phi Epsilon",
-        "points": [
-          "230+ members, first on campus in GPA and size."
-        ]
+        "head": "President, [Sigma Phi Epsilon, SC Alpha](https://www.linkedin.com/company/sigma-phi-epsilon-sc-alpha/)",
+        "points": []
       },
       {
         "head": "Alpha Fund Manager, [Alpha Kappa Psi](https://www.linkedin.com/company/alpha-kappa-psi-beta-upsilon1801)",
-        "points": [
-          "Ran a $23,000 portfolio with 12 analysts, up 12% in six months."
-        ]
+        "points": []
       }
     ]
   }
