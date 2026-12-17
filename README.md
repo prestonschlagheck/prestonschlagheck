@@ -7,13 +7,15 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prestonschlagheck/prestonschlagheck/output/ticker-dark.svg"><img alt="$PRES contribution chart" src="https://raw.githubusercontent.com/prestonschlagheck/prestonschlagheck/output/ticker-light.svg" width="100%"></picture></p>
 
-Shipping apps and AI products end to end. Currently Head of Product at [Mano Wellness](https://manowellness.app).
+Shipping apps and AI products end to end. Head of Product at [Mano Wellness](https://manowellness.app), joining [Anduril](https://www.anduril.com/) this summer as a finance data analyst intern.
 
 #### Work
 
+- Incoming, [Anduril Industries](https://www.anduril.com/)
+  - Finance Data Analyst Intern
 - Head of Product, [Mano Wellness](https://manowellness.app)
-  - AI health coach on iOS and web. Hundreds of users, 4+ corporate clients.
-- AI Strategy & Automations, [Direct Journeyline Holdings](https://www.directjh.com)
+  - AI health coach on iOS, Android, and web. Hundreds of users, 4+ corporate clients.
+- AI Strategy Intern, [Direct Journeyline Holdings](https://www.directjh.com)
   - Automated month-end close and forecasting. 10+ hours saved a week.
 - Co-founder & Lead Engineer, [Diffuse](https://www.diffuse.press)
   - AI newsroom on Next.js and Supabase. 26K monthly pageviews, profitable in 4 months.
@@ -21,6 +23,8 @@ Shipping apps and AI products end to end. Currently Head of Product at [Mano Wel
   - AI products for 8 paying clients.
 - Agentic AI Intern, [US HealthConnect](https://www.ushealthconnect.com)
   - 2 AI agents and 6 workflows. Turnaround down 35%.
+- Web Developer, [Direct Journeyline Holdings](https://www.directjh.com)
+  - Rebuilt the company's portfolio sites.
 
 #### Education & Leadership
 
@@ -30,4 +34,6 @@ Shipping apps and AI products end to end. Currently Head of Product at [Mano Wel
   - Finance & Business Analytics, class of 2028. 3.72 GPA.
 - President, Sigma Phi Epsilon
   - 230+ members, first on campus in GPA and size.
+- Alpha Fund Manager, [Alpha Kappa Psi](https://www.linkedin.com/company/alpha-kappa-psi-beta-upsilon1801)
+  - Ran a $23,000 portfolio with 12 analysts, up 12% in six months.
 

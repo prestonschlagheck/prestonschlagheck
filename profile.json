@@ -3,7 +3,7 @@
   "fullName": "Preston Schlagheck",
   "ticker": "PRES",
   "intro": [
-    "Shipping apps and AI products end to end. Currently Head of Product at [Mano Wellness](https://manowellness.app)."
+    "Shipping apps and AI products end to end. Head of Product at [Mano Wellness](https://manowellness.app), joining [Anduril](https://www.anduril.com/) this summer as a finance data analyst intern."
   ],
   "socials": {
     "x": "prestonschlag",
@@ -14,13 +14,19 @@
   "sections": {
     "Work": [
       {
-        "head": "Head of Product, [Mano Wellness](https://manowellness.app)",
+        "head": "Incoming, [Anduril Industries](https://www.anduril.com/)",
         "points": [
-          "AI health coach on iOS and web. Hundreds of users, 4+ corporate clients."
+          "Finance Data Analyst Intern"
         ]
       },
       {
-        "head": "AI Strategy & Automations, [Direct Journeyline Holdings](https://www.directjh.com)",
+        "head": "Head of Product, [Mano Wellness](https://manowellness.app)",
+        "points": [
+          "AI health coach on iOS, Android, and web. Hundreds of users, 4+ corporate clients."
+        ]
+      },
+      {
+        "head": "AI Strategy Intern, [Direct Journeyline Holdings](https://www.directjh.com)",
         "points": [
           "Automated month-end close and forecasting. 10+ hours saved a week."
         ]
@@ -42,6 +48,12 @@
         "points": [
           "2 AI agents and 6 workflows. Turnaround down 35%."
         ]
+      },
+      {
+        "head": "Web Developer, [Direct Journeyline Holdings](https://www.directjh.com)",
+        "points": [
+          "Rebuilt the company's portfolio sites."
+        ]
       }
     ],
     "Education & Leadership": [
@@ -61,6 +73,12 @@
         "head": "President, Sigma Phi Epsilon",
         "points": [
           "230+ members, first on campus in GPA and size."
+        ]
+      },
+      {
+        "head": "Alpha Fund Manager, [Alpha Kappa Psi](https://www.linkedin.com/company/alpha-kappa-psi-beta-upsilon1801)",
+        "points": [
+          "Ran a $23,000 portfolio with 12 analysts, up 12% in six months."
         ]
       }
     ]
